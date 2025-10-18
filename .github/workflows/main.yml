@@ -1,0 +1,16 @@
+# 1. Layihə zip faylını endir
+curl -L -o badam_music_full.zip "https://badammusic-builds.s3.amazonaws.com/v1/badam_music_full.zip"
+
+# 2. Zip-i aç
+unzip badam_music_full.zip -d BadamMusic
+cd BadamMusic
+
+# 3. Git quraşdır və faylları əlavə et
+git init
+git add .
+git commit -m "Initial BadamMusic Flutter project"
+git branch -M main
+
+# 4. Repo-ya qoşul və yüklə
+git remote add origin https://github.com/badammusic/BadamMusic.git
+git push -u origin main
